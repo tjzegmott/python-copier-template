@@ -22,7 +22,7 @@ def default_answers() -> dict:
         "github_username": "testuser",
         "repository_name": "test-project",
         "python_version": "3.12",
-        "python_versions_matrix": "3.10,3.11,3.12,3.13",
+        "python_versions_matrix": "3.11,3.12,3.13,3.14,3.15",
         "include_cli": True,
         "include_github_actions": True,
         "include_docker": True,
@@ -241,7 +241,7 @@ class TestLicenses:
 class TestPythonVersions:
     """Tests for Python version configuration."""
 
-    @pytest.mark.parametrize("version", ["3.10", "3.11", "3.12", "3.13"])
+    @pytest.mark.parametrize("version", ["3.11", "3.12", "3.13", "3.14", "3.15"])
     def test_python_version_in_pyproject(
         self, tmp_path: Path, default_answers: dict, version: str
     ):

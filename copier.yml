@@ -83,7 +83,6 @@ python_version:
   type: str
   help: "Minimum Python version"
   choices:
-    - "3.10"
     - "3.11"
     - "3.12"
     - "3.13"
@@ -94,7 +93,7 @@ python_version:
 python_versions_matrix:
   type: str
   help: "Python versions for CI matrix testing (comma-separated)"
-  default: "3.10,3.11,3.12,3.13,3.14,3.15"
+  default: "3.11,3.12,3.13,3.14,3.15"
 
 # =============================================================================
 # Features
